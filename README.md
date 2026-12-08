@@ -7,6 +7,8 @@ A Playwright and pytest suite for account visibility, SLA filters, and keyboard 
 
 ![Browser test report with eight passing cases](assets/test-report.png)
 
+[View the latest passing browser test report](https://daniel-ald1.github.io/playwright-portal-qa-harness/).
+
 ## Run the suite
 
 Use Python 3.13 and install the dependencies in a virtual environment.
